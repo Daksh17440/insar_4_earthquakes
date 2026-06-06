@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/plugins/insar_earthquake_modelling" >
+        <file>icon.png</file>
+    </qresource>
+</RCC>

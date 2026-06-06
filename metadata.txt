@@ -1,0 +1,43 @@
+[general]
+name=InSAR Earthquake Modelling
+qgisMinimumVersion=3.0
+description=The plugin helps in forward modelling to help us visualize the structural geology(strike/dip/rake/depth etc.)of earthquake's slip from the wrapped interferograms.
+version=0.7
+author=Daksh17440
+email=draciel.mart007@gmail.com
+
+about=The plugin is created in python script and follows the Okada model(1985) for fault forward modelling. 
+
+tracker=https://github.com/Daksh17440/insar_4_earthquakes/issues
+repository=https://github.com/Daksh17440/insar_4_earthquakes
+# End of mandatory metadata
+
+# Recommended items:
+
+hasProcessingProvider=no
+# Uncomment the following line and add your changelog:
+# changelog=
+
+# Tags are comma separated with spaces allowed
+tags=insar, earthquake, forward modelling, insar4eq, insar4earthquake, inversion, python
+
+homepage=https://github.com/Daksh17440/insar_4_earthquakes
+category=Plugins
+icon=icon.png
+# experimental flag
+experimental=False
+
+# deprecated flag (applies to the whole plugin, not just a single version)
+deprecated=False
+
+# Since QGIS 3.8, a comma separated list of plugins to be installed
+# (or upgraded) can be specified.
+# Check the documentation for more information.
+# plugin_dependencies=
+
+Category of the plugin: Raster, Vector, Database or Web
+# category=
+
+# If the plugin can run on QGIS Server.
+server=False
+

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  insar_earthquake_modelling_dialog_base.ui
+  ==========================================
+  Plugin Builder generated this file as a QDialog scaffold.
+
+  In v0.1 the dialog class (insar_earthquake_modelling_dialog.py) has been
+  promoted to a QDockWidget that builds its own UI entirely in Python code.
+  This .ui file is therefore NOT loaded at runtime (uic.loadUiType is not
+  called) but is kept in the plugin folder so that the Plugin Builder
+  metadata and any Qt Designer round-trip remain intact.
+
+  To revert to a .ui-driven approach, restore the uic.loadUiType() call in
+  insar_earthquake_modelling_dialog.py and redesign this file in Qt Designer.
+-->
+<ui version="4.0">
+ <class>insar_earthquake_modellingDialogBase</class>
+ <widget class="QDialog" name="insar_earthquake_modellingDialogBase">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>400</width>
+    <height>300</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>InSAR Earthquake Modelling</string>
+  </property>
+  <widget class="QDialogButtonBox" name="button_box">
+   <property name="geometry">
+    <rect>
+     <x>30</x>
+     <y>240</y>
+     <width>341</width>
+     <height>32</height>
+    </rect>
+   </property>
+   <property name="orientation">
+    <enum>Qt::Horizontal</enum>
+   </property>
+   <property name="standardButtons">
+    <set>QDialogButtonBox::Cancel|QDialogButtonBox::Ok</set>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections>
+  <connection>
+   <sender>button_box</sender>
+   <signal>accepted()</signal>
+   <receiver>insar_earthquake_modellingDialogBase</receiver>
+   <slot>accept()</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>248</x>
+     <y>254</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>157</x>
+     <y>274</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>button_box</sender>
+   <signal>rejected()</signal>
+   <receiver>insar_earthquake_modellingDialogBase</receiver>
+   <slot>reject()</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>316</x>
+     <y>260</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>286</x>
+     <y>274</y>
+    </hint>
+   </hints>
+  </connection>
+ </connections>
+</ui>
